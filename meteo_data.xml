@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<meteo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="file:/C:/Users/User/Desktop/Master%20II/Service%20Web/meteo/meteo.xsd">
+    <mesure date="2024-11-11">
+        <ville nom="Paris" temperature="2"/>
+        <ville nom="Nante" temperature="1"/>
+        <ville nom="Poitier" temperature="4"/>
+        <ville nom="Clermond-Ferrand" temperature="5"/>
+        <ville nom="Nantie" temperature="3.5"/>
+    </mesure>
+</meteo>
